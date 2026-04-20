@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Premium Coffee Restaurant providing the finest roasts and pastries.">
+  <title>Aura Coffee House</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>//./css/style.css
+
+<body>
+  <nav class="navbar">
+    <div class="logo">Aura.</div>
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#menu">Menu</a></li>
+      <li><a href="#about">About</a></li>
+      <li><button id="cart-btn" class="btn btn-outline" style="position:relative;">
+          Cart <span id="cart-badge" class="badge">0</span>
+        </button></li>
+      <li><a href="#contact" class="btn btn-primary">Contact Us</a></li>
+    </ul>
+  </nav>
+
+  <header id="home" class="hero">
+    <div class="hero-content">
+      <h1>Awaken Your Senses.</h1>
+      <p>Experience the finest artisanal coffee, expertly roasted and brewed to perfection in a warm, inviting
+        atmosphere.</p>
+      <a href="#menu" class="btn btn-primary">Discover Our Menu</a>
+    </div>
+  </header>
+
+  <section id="menu" class="menu-section">
+    <div class="section-header">
+      <h2>Our Crafted Menu</h2>
+      <p>Hand-picked beans, delicate pastries, and a taste you won't forget.</p>
+    </div>
+
+    <div id="menu-container" class="menu-grid">
+      <!-- Menu items will be dynamically injected here using JavaScript -->
+      <div class="loading-state">
+        <div class="spinner"></div>
+        <p>Brewing our menu...</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="about-section">
+    <div class="about-content">
+      <h2>The Aura Experience</h2>
+      <p>Born from a passion for authentic coffee culture, Aura is more than just a cafe. We source our beans ethically
+        from single-origin farms and roast them in-house. Our baristas are artisans who dedicate their craft to pulling
+        the perfect shot every single time.</p>
+    </div>
+    <div class="about-image">
+      <img src="https://images.unsplash.com/photo-1497935586351-b67a49e012bf?q=80&w=600&auto=format&fit=crop"
+        alt="Barista pouring latte art">
+    </div>
+  </section>
+
+  <section id="process" class="process-section"
+    style="padding: 8rem 5%; background: var(--color-bg-dark); text-align: center; position: relative;">
+    <div
+      style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: linear-gradient(rgba(18, 18, 18, 0.9), rgba(18, 18, 18, 0.95)), url('https://images.unsplash.com/photo-1511920170033-f8396924c648?q=80&w=1600&auto=format&fit=crop') center/cover fixed; z-index: -1;">
+    </div>
+
+    <div class="section-header">
+      <h2 style="color: var(--color-primary);">The Art of Roasting</h2>
+      <p style="color: #ccc;">From ethical farms directly to your cup.</p>
+    </div>
+
+    <div class="process-grid"
+      style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 2.5rem; max-width: 1200px; margin: 0 auto; padding: 0 1rem;">
+      <div class="process-card"
+        style="padding: 3rem 2rem; background: rgba(30, 30, 30, 0.6); backdrop-filter: blur(10px); border-radius: 12px; border: 1px solid rgba(212, 175, 55, 0.1);">
+        <div style="font-size: 3rem; margin-bottom: 1.5rem; text-shadow: 0 0 15px rgba(212, 175, 55, 0.5);">🌱</div>
+        <h3
+          style="color: var(--color-primary); margin-bottom: 1rem; font-size: 1.4rem; font-family: var(--font-heading);">
+          Ethical Sourcing</h3>
+        <p style="color: var(--color-text-muted); font-size: 0.95rem; line-height: 1.6;">We hand-select the finest
+          ethically grown beans from sustainable single-origin farms around the world.</p>
+      </div>
+
+      <div class="process-card"
+        style="padding: 3rem 2rem; background: rgba(30, 30, 30, 0.6); backdrop-filter: blur(10px); border-radius: 12px; border: 1px solid rgba(212, 175, 55, 0.1);">
+        <div style="font-size: 3rem; margin-bottom: 1.5rem; text-shadow: 0 0 15px rgba(212, 175, 55, 0.5);">🔥</div>
+        <h3
+          style="color: var(--color-primary); margin-bottom: 1rem; font-size: 1.4rem; font-family: var(--font-heading);">
+          Artisan Roasting</h3>
+        <p style="color: var(--color-text-muted); font-size: 0.95rem; line-height: 1.6;">Our master roasters carefully
+          draw out the unique, delicate flavor profile and aroma of each bean.</p>
+      </div>
+
+      <div class="process-card"
+        style="padding: 3rem 2rem; background: rgba(30, 30, 30, 0.6); backdrop-filter: blur(10px); border-radius: 12px; border: 1px solid rgba(212, 175, 55, 0.1);">
+        <div style="font-size: 3rem; margin-bottom: 1.5rem; text-shadow: 0 0 15px rgba(212, 175, 55, 0.5);">☕</div>
+        <h3
+          style="color: var(--color-primary); margin-bottom: 1rem; font-size: 1.4rem; font-family: var(--font-heading);">
+          Precision Brewing</h3>
+        <p style="color: var(--color-text-muted); font-size: 0.95rem; line-height: 1.6;">Crafted with absolute
+          precision, our baristas pour passion and artistry into every single cup.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="about-section" style="flex-direction: column; text-align: center; gap: 1.5rem;">
+    <div class="about-content" style="max-width: 600px; margin: 0 auto;">
+      <h2>Contact Us</h2>
+      <p>We'd love to hear from you. Visit us at our location or reach out below.</p>
+      <p style="margin-top: 1rem;"><strong>Address:</strong> 12, Aura Lane, Bandra West, Mumbai – 400050</p>
+      <p><strong>Phone:</strong> +91 98765 43210</p>
+      <p><strong>Email:</strong> hello@auracoffeehouse.com</p>
+      <p><strong>Hours:</strong> Mon – Sun, 8:00 AM – 10:00 PM</p>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-content">
+      <div class="brand">
+        <h2>Aura.</h2>
+        <p>Where every cup tells a story.</p>
+      </div>
+      <div class="links">
+        <h3>Quick Links</h3>
+        <a href="#home">Home</a>
+        <a href="#menu">Menu</a>
+      </div>
+      <div>
+        <p>&copy; 2026 Aura Coffee House. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Cart Modal -->
+  <div id="cart-overlay" class="modal-overlay">
+    <div class="cart-modal">
+      <div class="cart-header">
+        <h2>Your Cart</h2>
+        <button id="close-cart" class="close-btn">&times;</button>
+      </div>
+      <div id="cart-items" class="cart-items-container">
+        <!-- Cart items generated by JS -->
+      </div>
+      <div class="cart-footer">
+        <div class="cart-summary">
+          <span>Subtotal:</span>
+          <span id="cart-subtotal">₹0.00</span>
+        </div>
+        <div class="cart-summary">
+          <span>Tax (8%):</span>
+          <span id="cart-tax">₹0.00</span>
+        </div>
+        <div class="cart-total">
+          <span>Total:</span>
+          <span id="cart-total-price">₹0.00</span>
+        </div>
+        <div class="payment-method-container" style="margin-top: 1.5rem; margin-bottom: 1.5rem;">
+          <label style="display:block; margin-bottom: 0.8rem; font-weight: 500; color: var(--color-text);">Select
+            Payment Method</label>
+          <div class="payment-grid" style="display: grid; grid-template-columns: 1fr 1fr; gap: 0.8rem;">
+            <label class="payment-card">
+              <input type="radio" name="payment" value="Credit Card" checked>
+              <div class="payment-card-content">
+                <svg class="payment-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="1" y="4" width="22" height="16" rx="2" ry="2"></rect>
+                  <line x1="1" y1="10" x2="23" y2="10"></line>
+                </svg>
+                <span class="payment-name">Credit Card</span>
+              </div>
+            </label>
+            <label class="payment-card">
+              <input type="radio" name="payment" value="Debit Card">
+              <div class="payment-card-content">
+                <svg class="payment-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="5" width="20" height="14" rx="2"></rect>
+                  <line x1="2" y1="10" x2="22" y2="10"></line>
+                </svg>
+                <span class="payment-name">Debit Card</span>
+              </div>
+            </label>
+            <label class="payment-card" style="grid-column: span 2;">
+              <input type="radio" name="payment" value="UPI">
+              <div class="payment-card-content">
+                <svg class="payment-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 12V7H5a2 2 0 0 1 0-4h14v4"></path>
+                  <path d="M3 5v14a2 2 0 0 0 2 2h16v-5"></path>
+                  <path d="M18 12a2 2 0 0 0 0 4h4v-4Z"></path>
+                </svg>
+                <span class="payment-name">GPay / Paytm</span>
+              </div>
+            </label>
+          </div>
+
+          <!-- Dynamic Details Boxes -->
+          <div id="card-details-wrapper" class="payment-details-container" style="display: block;">
+            <div class="form-group">
+              <label>Cardholder Name</label>
+              <input type="text" class="form-input" placeholder="John Doe">
+            </div>
+            <div class="form-group" style="margin-top: 0.8rem;">
+              <label>Card Number</label>
+              <input type="text" class="form-input" placeholder="0000 0000 0000 0000">
+            </div>
+            <div class="form-row" style="margin-top: 0.8rem;">
+              <div class="form-group">
+                <label>Expiry Date</label>
+                <input type="text" class="form-input" placeholder="MM/YY">
+              </div>
+              <div class="form-group">
+                <label>CVV Number</label>
+                <input type="password" class="form-input" placeholder="123">
+              </div>
+            </div>
+          </div>
+
+          <div id="upi-details-wrapper" class="payment-details-container" style="display: none; text-align: center;">
+            <p style="margin-bottom: 0.8rem; font-size: 0.9rem; color: var(--color-text-muted);">Scan QR Code with any UPI App</p>
+            <div style="background: white; display: inline-block; padding: 10px; border-radius: 8px; border: 2px solid var(--color-primary); margin-bottom: 1rem;">
+              <img src="https://api.qrserver.com/v1/create-qr-code/?size=120x120&data=AuraCoffeeUPI" alt="QR Code" style="display: block; width: 120px; height: 120px;">
+            </div>
+            <div class="form-group" style="text-align: left;">
+              <label>Or enter Mobile No. / UPI ID</label>
+              <input type="text" class="form-input" placeholder="user@upi">
+            </div>
+          </div>
+        </div>
+        <button id="checkout-btn" class="btn btn-primary" style="width: 100%; margin-top: 1rem;">Pay & Checkout</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>//./js/app.js
+</body>
+
+</html>
