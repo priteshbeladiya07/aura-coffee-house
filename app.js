@@ -271,7 +271,7 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   });
 
-  // --- Init ---
+  
   fetchMenu();
   updateCartUI();
   
